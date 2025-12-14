@@ -1,0 +1,7 @@
+archivo.txt
+directorio-interno/
+invierno.txt
+listado.txt
+otoño.txt
+primavera.txt
+verano.txt
